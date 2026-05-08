@@ -1,0 +1,9 @@
+# Allow file uploads up to 10MB
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+
+# Prevent directory listing
+Options -Indexes
+
+# Custom 404
+ErrorDocument 404 /property-portal/index.php

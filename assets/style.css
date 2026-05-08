@@ -1,0 +1,158 @@
+/* ============================================================
+   style.css — GharDhundo Custom Styles
+   ============================================================ */
+
+/* ----- Global ----- */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ----- Property Card ----- */
+.property-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+.property-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.property-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.property-card .img-placeholder {
+    height: 200px;
+    background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    color: #4caf50;
+}
+
+/* ----- Badges ----- */
+.badge-rent   { background-color: #198754; color: #fff; }
+.badge-sale   { background-color: #0d6efd; color: #fff; }
+.badge-pending  { background-color: #ffc107; color: #212529; }
+.badge-approved { background-color: #198754; color: #fff; }
+.badge-rejected { background-color: #dc3545; color: #fff; }
+
+/* ----- Search bar ----- */
+.search-section {
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    padding: 40px 0;
+    color: white;
+}
+
+.search-section h1 {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+/* ----- Finance Tools ----- */
+.finance-tab-content {
+    background: #fff;
+    border-radius: 0 12px 12px 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+/* ----- Stat cards (seller dashboard, admin) ----- */
+.stat-card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+/* ----- Detail page image gallery ----- */
+.gallery-img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.gallery-thumb {
+    width: 80px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.gallery-thumb:hover,
+.gallery-thumb.active {
+    border-color: #198754;
+}
+
+/* ----- Amenities icons ----- */
+.amenity-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #e8f5e9;
+    color: #1b5e20;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    margin: 3px;
+}
+
+/* ----- Admin panel ----- */
+.admin-sidebar {
+    background: #212529;
+    min-height: calc(100vh - 60px);
+    padding: 20px 0;
+}
+
+.admin-sidebar a {
+    color: #adb5bd;
+    text-decoration: none;
+    display: block;
+    padding: 10px 20px;
+    transition: background 0.2s;
+}
+
+.admin-sidebar a:hover,
+.admin-sidebar a.active {
+    background: #2d3748;
+    color: #fff;
+}
+
+/* ----- Misc ----- */
+.page-header {
+    background: #fff;
+    border-bottom: 1px solid #dee2e6;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+.page-header h2 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.section-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    border-left: 4px solid #198754;
+    padding-left: 10px;
+    margin-bottom: 16px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+    .property-card .card-img-top { height: 160px; }
+    .search-section h1 { font-size: 1.4rem; }
+}
+

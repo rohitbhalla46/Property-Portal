@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
+  <rect width="400" height="200" fill="#e8f5e9"/>
+  <text x="200" y="95" font-size="52" text-anchor="middle" fill="#4caf50">🏠</text>
+  <text x="200" y="135" font-size="14" text-anchor="middle" fill="#888" font-family="sans-serif">No Image</text>
+</svg>
